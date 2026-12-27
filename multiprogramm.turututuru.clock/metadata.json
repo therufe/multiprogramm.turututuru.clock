@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "multiprogramm (оригинал)"
+            },
+            {
+                "Name": "ruf (плазмоид)"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Часы Мультипрограмма, только плазмоид",
+        "Icon": "/icons/icon.png",
+        "Id": "multiprogramm.turututuru.clock",
+        "Name": "Часы Multiprogramm",
+        "Version": "1.0",
+        "Website": "https://github.com/therufe/multiprogramm.turututuru.clock"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
